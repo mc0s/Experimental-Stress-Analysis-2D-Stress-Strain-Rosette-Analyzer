@@ -119,23 +119,7 @@ Independent hand calculations were compared against the application outputs:
 | **Rectangular Rosette** ($0^\circ, 45^\circ, 90^\circ$) | $\varepsilon_a = 400$, $\varepsilon_b = 200$, $\varepsilon_c = -100\,\mu\varepsilon$; $E = 200\text{ GPa}$, $\nu = 0.3$ | $\varepsilon_x = 400$, $\varepsilon_y = -100$, $\gamma_{xy} = 100\,\mu\varepsilon$, $\varepsilon_1 = 404.95\,\mu\varepsilon$, $\sigma_1 = 82.08$, $\sigma_2 = 3.63\text{ MPa}$ | $\varepsilon_x = 400$, $\varepsilon_y = -100$, $\gamma_{xy} = 100\,\mu\varepsilon$, $\varepsilon_1 = 404.95\,\mu\varepsilon$, $\sigma_1 = 82.08$, $\sigma_2 = 3.63\text{ MPa}$ | MATCH | 
 | **Delta Rosette** ($0^\circ, 60^\circ, 120^\circ$) | $\varepsilon_a = 300$, $\varepsilon_b = 150$, $\varepsilon_c = -200\,\mu\varepsilon$; $E = 70\text{ GPa}$, $\nu = 0.33$ | $\varepsilon_x = 300$, $\varepsilon_y = -133.33$, $\gamma_{xy} = 404.15\,\mu\varepsilon$, $\varepsilon_1 = 380.23\,\mu\varepsilon$, $\sigma_1 = 24.39$, $\sigma_2 = -6.95\text{ MPa}$ | $\varepsilon_x = 300$, $\varepsilon_y = -133.33$, $\gamma_{xy} = 404.15\,\mu\varepsilon$, $\varepsilon_1 = 380.23\,\mu\varepsilon$, $\sigma_1 = 24.39$, $\sigma_2 = -6.95\text{ MPa}$ | MATCH | 
 
-## How to Run & Deploy
 
-### Run Locally
-
-1. Clone or download this repository.
-
-2. Open `index.html` directly in any web browser.
-
-### Deploy on GitHub Pages
-
-1. Push `index.html` and `README.md` to a public GitHub repository.
-
-2. Go to **Settings → Pages**.
-
-3. Under **Build and deployment**, set **Source** to `Deploy from a branch`, select `main` and `/ (root)`, then click **Save**.
-
-4. Your live app will be available at `https://<your-username>.github.io/<repo-name>/`.
 
 ## Notes
 
